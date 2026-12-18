@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/ubergeek24/lesson8#readme",
   "devDependencies": {
-    "jest": "^30.5.2"
+    "jest": "^29.7.0"
   }
 }
