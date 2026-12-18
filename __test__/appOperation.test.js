@@ -11,3 +11,7 @@ test("addition of 2 numbers", ()=> {
 test("subtraction of 2 numbers", ()=> {
     expect(appOperations.subtract(15,5)).toBe(10);
 }); 
+
+test("divide 2 numbers", ()=> {
+    expect(appOperations.divide(15,5)).toBe(3);
+}); 
