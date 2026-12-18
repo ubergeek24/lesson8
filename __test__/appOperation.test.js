@@ -7,3 +7,7 @@ test("multiplication property of zero", ()=> {
 test("addition of 2 numbers", ()=> {
     expect(appOperations.add(5,5)).toBe(10);
 }); 
+
+test("subtraction of 2 numbers", ()=> {
+    expect(appOperations.subtract(15,5)).toBe(10);
+}); 
