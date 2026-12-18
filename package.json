@@ -20,5 +20,16 @@
   "homepage": "https://github.com/ubergeek24/lesson8#readme",
   "devDependencies": {
     "jest": "^30.5.2"
+  },
+  "overrides": {
+  "@jest/reporters": {
+    "glob": "^14.0.6"
+  },
+  "jest-config": {
+    "glob": "^14.0.6"
+  },
+  "jest-runtime": {
+    "glob": "^14.0.6"
   }
+}
 }
