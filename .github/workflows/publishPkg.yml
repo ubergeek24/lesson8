@@ -16,6 +16,7 @@ jobs:
               with:
                 node-version: 24
                 package-manager-cache: false # Disable automatic npm caching if not required
+                registry-url: https://npm.pkg.github.com
             - run: npm ci
             - run: npm publish
               env:
